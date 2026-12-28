@@ -3,7 +3,9 @@
 Two-player chess on one computer, in C and SDL2.
 
 **Created:** February 2026 or earlier  
-**Last changed:** February 2026 or earlier
+**Last changed:** 19 February 2026
+
+> **Status:** Unfinished. Playable, but some rules are missing.
 
 ## About
 
@@ -58,5 +60,3 @@ $ ./main
 ## License
 
 MIT, see [LICENSE](LICENSE).
-
-Code by [sewmo](https://github.com/sewmo). Claude wrote this README and set up the repository.
