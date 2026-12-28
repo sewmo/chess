@@ -1,0 +1,7 @@
+*.exe
+*.dll
+.vscode/
+main
+
+# Artwork and sounds of unconfirmed origin. See "Assets" in README.md.
+assets/
